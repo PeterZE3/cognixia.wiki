@@ -58,4 +58,6 @@ Linking builds together
 Adding new users
 Setting permissions for users
 Security
+Role Based Security
+Pipeline
 
