@@ -44,3 +44,18 @@ When you upstream a local branch, you are saving the remote branch push location
 The command to use, after you are connected to the remote repo is
 git push -u origin (insert branch name)
 
+Jenkins Topics:
+
+Installing Jenkins
+Creating a job
+configuring jobs in jenkins
+building jobs in jenkins
+Jenkins build successes and failures
+Github integration with jenkins
+Webhook triggers to build in jenkins
+Adding plugins to jenkins, and where to find them
+Linking builds together
+Adding new users
+Setting permissions for users
+Security
+
